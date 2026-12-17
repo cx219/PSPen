@@ -1,0 +1,17 @@
+# Build artifacts and local Photoshop documents
+/dist/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.psd
+*.psb
+*.tmp
+*.log
+*.user
+.env
+.env.*
+.vs/
+.vscode/
+Thumbs.db
+.DS_Store

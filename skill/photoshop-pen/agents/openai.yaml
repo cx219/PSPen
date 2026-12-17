@@ -1,0 +1,4 @@
+interface:
+  display_name: "PSPen · Photoshop 控制"
+  short_description: "独立控制 Windows Photoshop，逐笔绘画、管理图层、调色和导出"
+  default_prompt: "使用 $photoshop-pen 在 Photoshop 新画布中逐笔绘画，检查预览并保存分层 PSD 和 PNG。"
